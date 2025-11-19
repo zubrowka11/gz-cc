@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>广州 Coffee Chat · 产品原型</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sand: '#f4efe7',
+              terracotta: '#ce6a5a',
+              midnight: '#1c1a2d',
+              coral: '#ef8b68',
+              blush: '#f6d5c3',
+              ink: '#1b1b1f',
+            },
+            fontFamily: {
+              sans: ['"Nunito"', '"PingFang SC"', 'Inter', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/custom.css" />
+  </head>
+  <body class="min-h-screen bg-gradient-to-br from-[#0c0b1a] via-[#1d1431] to-[#2c1b2f]">
+    <header class="max-w-6xl mx-auto px-6 py-8 text-white">
+      <p class="uppercase tracking-[0.35em] text-xs text-slate-300 mb-2">广州 Coffee Chat</p>
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-semibold leading-tight">
+            让每一杯咖啡都发生有温度的对话
+          </h1>
+          <p class="text-slate-200 mt-4 max-w-2xl">
+            通过状态流快速结识在广州的同频伙伴，匹配意图、约定地点、即时沟通。
+            原型聚焦「状态发现」「灵魂档案」「即时约聊」「线下打卡」四大核心旅程。
+          </p>
+        </div>
+        <div class="bg-white/10 rounded-3xl p-4 border border-white/15 max-w-sm">
+          <p class="text-xs uppercase tracking-wider text-slate-200 mb-2">核心指标</p>
+          <div class="flex justify-between text-sm text-white">
+            <div>
+              <p class="text-2xl font-semibold">4.9</p>
+              <p class="text-slate-300">匹配满意度</p>
+            </div>
+            <div>
+              <p class="text-2xl font-semibold">12min</p>
+              <p class="text-slate-300">平均响应</p>
+            </div>
+            <div>
+              <p class="text-2xl font-semibold">86%</p>
+              <p class="text-slate-300">线下转化</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-16 text-white space-y-12">
+      <section class="grid md:grid-cols-2 gap-8 items-start">
+        <article class="bg-white/10 rounded-3xl border border-white/10 p-6 space-y-4">
+          <div class="flex items-center gap-3 text-sm text-slate-200">
+            <i class="fa-solid fa-bezier-curve text-teracotta"></i>
+            <span>产品骨架</span>
+          </div>
+          <ul class="space-y-3 text-slate-100 text-sm leading-relaxed">
+            <li>
+              <strong class="text-white">状态发现：</strong>位置 + 意图 + 状态标签三因子筛选，帮助用户快速锁定同频对象。
+            </li>
+            <li>
+              <strong class="text-white">灵魂档案：</strong>展示职业履历、咖啡偏好、未来计划，建立信任；支持「灵感话题」提示破冰。
+            </li>
+            <li>
+              <strong class="text-white">即刻约聊：</strong>在档案卡中即可发起语音/咖啡邀请，提供推荐咖啡店与时间协商器。
+            </li>
+            <li>
+              <strong class="text-white">线下打卡：</strong>结合广州热门商圈咖啡地图，记录真实会面，沉淀「咖啡能量值」。
+            </li>
+          </ul>
+        </article>
+        <article class="bg-white/10 rounded-3xl border border-white/10 p-6 space-y-4">
+          <div class="flex items-center gap-3 text-sm text-slate-200">
+            <i class="fa-solid fa-diagram-project"></i>
+            <span>旅程规划</span>
+          </div>
+          <ol class="space-y-3 text-sm text-slate-100 leading-relaxed">
+            <li><span class="text-white font-semibold">1. 进入状态流：</span>基于天河/珠江新城等区域优先展示。</li>
+            <li><span class="text-white font-semibold">2. 浏览档案：</span>查看意图、个性签名与「灵魂档案」。</li>
+            <li><span class="text-white font-semibold">3. 心动交流：</span>使用话题卡引导对话，或直接发起咖啡邀请。</li>
+            <li><span class="text-white font-semibold">4. 线下跟进：</span>选择推荐咖啡店，生成行程卡并解锁积分。</li>
+          </ol>
+        </article>
+      </section>
+
+      <section class="space-y-5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-semibold">高保真界面预览</h2>
+          <p class="text-sm text-slate-300">通过 iframe 实时载入实际页面，方便导入 Figma</p>
+        </div>
+        <div class="grid gap-8 lg:grid-cols-4 md:grid-cols-2">
+          <div class="space-y-3 text-center">
+            <p class="text-sm text-slate-200">Home · 状态流</p>
+            <div class="iphone-frame bg-sand">
+              <div class="notch"></div>
+              <iframe src="home.html" title="home screen" class="w-full h-full rounded-[28px] border-0"></iframe>
+            </div>
+          </div>
+          <div class="space-y-3 text-center">
+            <p class="text-sm text-slate-200">档案 · Soul Card</p>
+            <div class="iphone-frame bg-sand">
+              <div class="notch"></div>
+              <iframe src="profile.html" title="profile screen" class="w-full h-full rounded-[28px] border-0"></iframe>
+            </div>
+          </div>
+          <div class="space-y-3 text-center">
+            <p class="text-sm text-slate-200">约咖 · Planner</p>
+            <div class="iphone-frame bg-sand">
+              <div class="notch"></div>
+              <iframe src="planner.html" title="planner screen" class="w-full h-full rounded-[28px] border-0"></iframe>
+            </div>
+          </div>
+          <div class="space-y-3 text-center">
+            <p class="text-sm text-slate-200">我 · 心情站</p>
+            <div class="iphone-frame bg-sand">
+              <div class="notch"></div>
+              <iframe src="me.html" title="me screen" class="w-full h-full rounded-[28px] border-0"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
